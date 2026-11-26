@@ -12,7 +12,7 @@ One word for your Wi-Fi: The-LAN-Before-Time — a pun on the film "The Land Bef
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (20 characters, one word, deterministic).
+Writes the line to `/output/entry.txt` (19 characters, one word, deterministic).
 
 ---
 
